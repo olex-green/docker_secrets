@@ -1,8 +1,8 @@
 [package]
 name = "docker_secrets"
-version = "0.1.1"
-authors = ["Alex Tkachuk <alex@pagespeed.green>"]
-edition = "2018"
+version = "0.2.0"
+authors = ["Olex Tkachuk <sasha.tkachuk@gmail.com>"]
+edition = "2024"
 description = "Returns Docker secrets in Rust"
 license = "MIT OR Apache-2.0"
 readme = "README.md"
@@ -10,3 +10,6 @@ keywords = ["docker", "secrets"]
 repository = "https://github.com/alexgreencode/docker_secrets.git"
 
 [dependencies]
+
+[dev-dependencies]
+tempfile = "3.24.0"
